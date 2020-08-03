@@ -1,4 +1,4 @@
-An Enum Utilities Class Library
+﻿An Enum Utilities Class Library
 
 
 <p>Copyright &#169; 2019 Fred Ekstrand</p>
